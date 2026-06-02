@@ -1,5 +1,5 @@
 <template>
-  <main class="flex-1 px-5 md:px-[100px] -mt-10">
+  <main class="flex-1 px-5 md:px-[100px] md:-mt-10 mt-16">
     <Home />
     <Careers />
     <Skills />
