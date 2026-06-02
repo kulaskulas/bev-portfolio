@@ -68,7 +68,7 @@
 
           <!-- Facebook -->
           <a
-            href="#"
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=beverly.amparo@gac.com"
             target="_blank"
             class="text-gray-600 hover:text-[#EA4335] transition"
           >
